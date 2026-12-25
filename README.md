@@ -41,12 +41,15 @@ Software engineer, previously at Amazon, Siemens, and Talabat. I like building p
 
 <table>
   <tr>
-    <td width="33%" valign="middle">
-      <a href="https://yosofbadr.com"><img src="./assets/yosofbadr.webp" alt="yosofbadr.com"></a>
-    </td>
-    <td width="67%" valign="middle">
+    <td width="50%" valign="top">
+      <a href="https://yosofbadr.com"><img src="./assets/yosofbadr.webp" alt="yosofbadr.com"></a><br>
       <b><a href="https://yosofbadr.com">yosofbadr.com</a></b><br>
-      <sub>Personal site with all of my projects, photography, and motorbikes in one place.</sub>
+      <sub>Personal site with projects, photography, and motorbikes.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://cv.yosofbadr.com"><img src="./assets/cv.webp" alt="CV"></a><br>
+      <b><a href="https://cv.yosofbadr.com">CV</a></b> · <a href="https://www.linkedin.com/in/yosofbadr/">LinkedIn</a><br>
+      <sub>Background, work history, and links in one clean page.</sub>
     </td>
   </tr>
 </table>
