@@ -1,29 +1,54 @@
-# Hi, I'm Yosof Badr
+Software engineer, previously at Amazon, Siemens, and Talabat. I like building products that make life easier.
 
-Backend Engineer at **Talabat** (Dubai, UAE). Previously at **Amazon** (Berlin, Germany) and **Siemens** (Manchester, UK).
+### Products
 
-I build distributed systems, developer platforms, and AI-powered tools. I'm interested in agentic architectures, knowledge graphs, and using AI to improve engineering workflows.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://quackless.yosofbadr.com"><img src="./assets/quackless.webp" alt="Quackless"></a><br>
+      <b><a href="https://github.com/yosofbadr/quackless">Quackless</a></b> · <a href="https://quackless.yosofbadr.com">site</a><br>
+      <sub>Keep music at full volume during macOS calls.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://frameharbor.yosofbadr.com"><img src="./assets/frameharbor.webp" alt="FrameHarbor"></a><br>
+      <b><a href="https://github.com/yosofbadr/frameharbor">FrameHarbor</a></b> · <a href="https://frameharbor.yosofbadr.com">site</a><br>
+      <sub>Copy camera cards to drives and verify every file.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://tinyclip.yosofbadr.com"><img src="./assets/tinyclip.webp" alt="TinyClip"></a><br>
+      <b><a href="https://github.com/yosofbadr/tinyclip">TinyClip</a></b> · <a href="https://tinyclip.yosofbadr.com">site</a><br>
+      <sub>Shrink videos to send, right from Finder or CLI.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://mantra.yosofbadr.com"><img src="./assets/mantra.webp" alt="Mantra"></a><br>
+      <b><a href="https://github.com/yosofbadr/mantra">Mantra</a></b> · <a href="https://mantra.yosofbadr.com">site</a><br>
+      <sub>Drive Zen Browser completely from the keyboard.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://motif.yosofbadr.com"><img src="./assets/motif.webp" alt="Motif"></a><br>
+      <b><a href="https://github.com/yosofbadr/motif">Motif</a></b> · <a href="https://motif.yosofbadr.com">site</a><br>
+      <sub>Search and preview UI components from any registry.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://watchless.yosofbadr.com"><img src="./assets/watchless.webp" alt="Watchless"></a><br>
+      <b><a href="https://github.com/yosofbadr/yt-transcript">Watchless</a></b> · <a href="https://watchless.yosofbadr.com">site</a><br>
+      <sub>YouTube transcripts for your terminal or agent.</sub>
+    </td>
+  </tr>
+</table>
 
-## Experience
+<table>
+  <tr>
+    <td width="33%" valign="middle">
+      <a href="https://yosofbadr.com"><img src="./assets/yosofbadr.webp" alt="yosofbadr.com"></a>
+    </td>
+    <td width="67%" valign="middle">
+      <b><a href="https://yosofbadr.com">yosofbadr.com</a></b><br>
+      <sub>Personal site with all of my projects, photography, and motorbikes in one place.</sub>
+    </td>
+  </tr>
+</table>
 
-**Talabat** -- Backend Engineer (Nov 2025 -- Present)
-
-**Amazon** -- Software Engineer (Sep 2021 -- Nov 2025)
-
-**Siemens** -- Full-Stack Engineer (Aug 2019 -- Sep 2020)
-
-## Currently Building
-
-**[Eudaimonia](https://github.com/yosofbadr)** -- An AI life operating system with event-driven multi-lane orchestration, semantic memory graph (FalkorDB/Graphiti), and configurable autonomy tiers. Built with Next.js, Convex, Inngest, and FalkorDB.
-
-## Tech
-
-**Languages:** Python, Go, TypeScript, Java, JavaScript, C/C++
-
-**AI/ML:** LangChain, RAG, Agentic Architectures, Claude Code, Vertex AI, HuggingFace, Graphiti, OpenRouter
-
-**Infrastructure:** AWS, Docker, Grafana, Convex, React/Next.js
-
-## Education
-
-**University of Manchester** -- BSc Computer Science, 1st Class Honours (2017 -- 2021)
+**Upstream fixes:** merged into Zen Browser, CockroachDB, Poetry, mypy, Dash, Actual Budget, Agones, and Terraform's AWS provider ([pull requests](https://github.com/search?q=author%3Ayosofbadr+is%3Apr+is%3Amerged+-user%3Ayosofbadr&type=pullrequests)).
