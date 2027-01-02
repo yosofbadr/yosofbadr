@@ -6,8 +6,40 @@
   <a href="https://github.com/search?q=author%3Ayosofbadr+is%3Apr+is%3Amerged+-user%3Ayosofbadr&type=pullrequests"><img src="./assets/upstream.webp" width="99%" alt="Upstream fixes merged into Zen Browser, CockroachDB, Poetry, mypy, Dash, Actual Budget, Agones, and Terraform AWS"></a>
 </p>
 
+### Mac Apps
+
+- **[FrameHarbor](https://frameharbor.yosofbadr.com)** ([repo](https://github.com/yosofbadr/frameharbor)) — Copy camera cards to multiple drives and verify every copy (Mac app, Rust CLI, Raycast, MCP) · `brew install --cask yosofbadr/tap/frameharbor`
+- **[Quackless](https://quackless.yosofbadr.com)** ([repo](https://github.com/yosofbadr/quackless)) — Keep music and videos at full volume during macOS calls, with per-app volume control (Swift, CoreAudio) · `brew install --cask yosofbadr/tap/quackless`
+- **[TinyClip](https://tinyclip.yosofbadr.com)** ([repo](https://github.com/yosofbadr/tinyclip)) — Compress videos to fit Discord, WhatsApp, or email right from Finder, Raycast, or CLI (Swift) · `brew install --cask yosofbadr/tap/tinyclip`
+
+### Agent & MCP Tooling
+
+- **[cloud-acp](https://github.com/yosofbadr/cloud-acp)** — ACP adapter for Claude, Codex, Cursor, Jules, Copilot, and Devin cloud sessions · `npx cloud-acp` · `brew install yosofbadr/tap/cloud-acp`
+- **[mcp-auth-local](https://github.com/yosofbadr/mcp-auth-local)** — Local MCP OAuth proxy, multi-account manager, and web dashboard · `brew install yosofbadr/tap/mcp-auth-local`
+- **[mcp-pool](https://github.com/yosofbadr/mcp-pool)** — Shared local MCP daemon with Playwright tab isolation · `brew install yosofbadr/tap/mcp-pool`
+- **[Motif](https://motif.yosofbadr.com)** ([repo](https://github.com/yosofbadr/motif)) — Search and preview UI components from any shadcn registry, Git repo, or folder (CLI, MCP, Raycast) · `npx motif-index` · `brew install yosofbadr/tap/motif`
+- **[Watchless](https://watchless.yosofbadr.com)** ([repo](https://github.com/yosofbadr/yt-transcript)) — YouTube transcripts from the browser, terminal, or coding agent with no API key (CLI, MCP, Raycast) · `npx @yosofbadr/yt-transcript` · `brew install yosofbadr/tap/watchless`
+
+### CLI & Infrastructure
+
+- **[gh-run-tail](https://github.com/yosofbadr/gh-run-tail)** — Stream GitHub Actions logs step by step while a workflow runs · `brew install yosofbadr/tap/gh-run-tail`
+- **[taildns](https://github.com/yosofbadr/taildns)** — Zero-config single-binary private DNS server for Tailscale · `brew install yosofbadr/tap/taildns`
+- **[mail-alias-cli](https://github.com/yosofbadr/mail-alias-cli)** — Manage SimpleLogin email aliases from the terminal or a coding agent · `brew install yosofbadr/tap/mail-alias`
+
+### Web & Browser Mods
+
+- **[Mantra](https://mantra.yosofbadr.com)** ([repo](https://github.com/yosofbadr/mantra)) — Drive Zen Browser completely from the keyboard, with zero telemetry
+- **[Color Me](https://colourme.yosofbadr.com)** — Find your personal color palette and test outfit combinations in the browser
+
+### Libraries & Packaging
+
+- **[app-pulse](https://github.com/yosofbadr/app-pulse)** — Zero-dependency opt-in Swift telemetry, error reporting, and feedback library for macOS apps
+- **[homebrew-tap](https://github.com/yosofbadr/homebrew-tap)** — Homebrew formulas and casks for all macOS apps and CLI tools · `brew tap yosofbadr/tap`
+
+---
+
 <details>
-<summary>About, experience &amp; projects</summary>
+<summary>About, experience &amp; upstream contributions</summary>
 
 ### Yosof Badr — Senior Software Engineer
 
@@ -19,23 +51,12 @@ Senior software engineer building distributed backend systems, cloud developer p
 - **Siemens** — Full-Stack Engineer (2019–2020): industrial data and time-series tooling for Insight Hub (`Python`, `TypeScript`, `Django`, `Dash`).
 - **The University of Manchester** — BSc Computer Science, First-Class Honours (2017–2021).
 
-### Shipped products & packages
-
-| Project | What it does | Links & install |
-| --- | --- | --- |
-| **FrameHarbor** | Copy camera cards to multiple drives and verify every copy (Mac app, Rust CLI, Raycast, MCP) | [Site](https://frameharbor.yosofbadr.com) · [Repo](https://github.com/yosofbadr/frameharbor) · `brew install yosofbadr/tap/frameharbor` |
-| **Quackless** | Keep music and videos at full volume during macOS calls (Swift, CoreAudio) | [Site](https://quackless.yosofbadr.com) · [Repo](https://github.com/yosofbadr/quackless) · `brew install yosofbadr/tap/quackless` |
-| **TinyClip** | Shrink videos to fit Discord, WhatsApp, or email from Finder or CLI (Swift, Raycast) | [Site](https://tinyclip.yosofbadr.com) · [Repo](https://github.com/yosofbadr/tinyclip) |
-| **Mantra** | Drive Zen Browser completely from the keyboard | [Site](https://mantra.yosofbadr.com) · [Repo](https://github.com/yosofbadr/mantra) |
-| **Motif** | Search and preview UI components from any shadcn registry or repo for you and your AI agent (MCP) | [Site](https://motif.yosofbadr.com) · [Repo](https://github.com/yosofbadr/motif) · `npx motif-index` |
-| **Watchless** | YouTube transcripts from the terminal or an AI agent with no API key (CLI, MCP, Raycast) | [Site](https://watchless.yosofbadr.com) · [Repo](https://github.com/yosofbadr/yt-transcript) · `npx @yosofbadr/yt-transcript` |
-| **cloud-acp** | Agent Client Protocol (ACP) adapter for Claude Code Cloud and Codex Cloud sessions | [Repo](https://github.com/yosofbadr/cloud-acp) · `npx cloud-acp` |
-| **Homebrew Tap** | macOS formulas and casks for Quackless, FrameHarbor, and CLI tools | [Repo](https://github.com/yosofbadr/homebrew-tap) |
-
 ### Upstream open-source contributions
 
 Merged pull requests across **Zen Browser**, **CockroachDB**, **Poetry**, **mypy**, **Dash**, **Actual Budget**, **Agones**, and **Terraform's AWS provider** ([view merged PRs](https://github.com/search?q=author%3Ayosofbadr+is%3Apr+is%3Amerged+-user%3Ayosofbadr&type=pullrequests)).
 
-- Website: [yosofbadr.com](https://yosofbadr.com) · CV: [cv.yosofbadr.com](https://cv.yosofbadr.com) · LinkedIn: [linkedin.com/in/yosofbadr](https://www.linkedin.com/in/yosofbadr/)
-
 </details>
+
+<p align="center">
+  <a href="https://yosofbadr.com">yosofbadr.com</a> · <a href="https://yosofbadr.com/writing">writing</a> · <a href="https://cv.yosofbadr.com">cv</a> · <a href="https://www.linkedin.com/in/yosofbadr/">linkedin</a>
+</p>
